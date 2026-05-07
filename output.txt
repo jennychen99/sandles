@@ -1,0 +1,11 @@
+
+> sandlens@1.0.0 dev
+> next dev
+
+  ▲ Next.js 14.2.35
+  - Local:        http://localhost:3000
+
+ ✓ Starting...
+ ✓ Ready in 6.4s
+[?25h
+Terminate batch job (Y/N)? Terminate batch job (Y/N)? 

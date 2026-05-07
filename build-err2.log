@@ -1,0 +1,164 @@
+[telemetry] {
+  "eventName": "NEXT_CLI_SESSION_STARTED",
+  "payload": {
+    "nextVersion": "14.2.35",
+    "nodeVersion": "v20.11.0",
+    "cliCommand": "build",
+    "isSrcDir": true,
+    "hasNowJson": false,
+    "isCustomServer": null,
+    "hasNextConfig": true,
+    "buildTarget": "default",
+    "hasWebpackConfig": false,
+    "hasBabelConfig": false,
+    "imageEnabled": true,
+    "imageFutureEnabled": true,
+    "basePathEnabled": false,
+    "i18nEnabled": false,
+    "locales": null,
+    "localeDomainsCount": null,
+    "localeDetectionEnabled": null,
+    "imageDomainsCount": 1,
+    "imageRemotePatternsCount": 0,
+    "imageLocalPatternsCount": null,
+    "imageSizes": "16,32,48,64,96,128,256,384",
+    "imageQualities": null,
+    "imageLoader": "default",
+    "imageFormats": "image/webp",
+    "nextConfigOutput": null,
+    "trailingSlashEnabled": false,
+    "reactStrictMode": true,
+    "webpackVersion": 5,
+    "turboFlag": false,
+    "appDir": true,
+    "pagesDir": false,
+    "staticStaleTime": 300,
+    "dynamicStaleTime": 30
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "@types/node",
+    "packageVersion": "^20.9.0"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "@types/react",
+    "packageVersion": "^18.2.37"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "@types/react-dom",
+    "packageVersion": "^18.2.15"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "autoprefixer",
+    "packageVersion": "^10.4.16"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "eslint",
+    "packageVersion": "^8.52.0"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "eslint-config-next",
+    "packageVersion": "^14.0.3"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "postcss",
+    "packageVersion": "^8.4.31"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "tailwindcss",
+    "packageVersion": "^3.3.5"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "typescript",
+    "packageVersion": "^5.2.2"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "@dnd-kit/core",
+    "packageVersion": "^6.0.8"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "@dnd-kit/sortable",
+    "packageVersion": "^7.0.2"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "@dnd-kit/utilities",
+    "packageVersion": "^3.2.1"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "framer-motion",
+    "packageVersion": "^10.16.4"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "next",
+    "packageVersion": "^14.1.0"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "react",
+    "packageVersion": "^18.2.0"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "react-dom",
+    "packageVersion": "^18.2.0"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_PACKAGE_DETECTED",
+  "payload": {
+    "packageName": "zustand",
+    "packageVersion": "^4.4.7"
+  }
+}
+[telemetry] {
+  "eventName": "NEXT_BUILD_FEATURE_USAGE",
+  "payload": {
+    "featureName": "build-lint",
+    "invocationCount": 1
+  }
+}

@@ -1,0 +1,1 @@
+C:\NodeJS\node.exe C:\Users\chenj\Desktop\心理app\陈臭宝\node_modules\next\dist\bin\next build
